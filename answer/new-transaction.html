@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BeeMart - New Transaction</title>
+    <link rel="stylesheet" href="new-transaction.css">
+</head>
+<body>
+    <div class="kepala">
+        <span class="merek">BeeMart</span>
+        <div class="sisi-kanan">
+            <span class="info-pengguna">4/9/2026, 10.32.46 | Kasir: steven</span>
+            <a href="login.html" class="tombol tombol-merah tombol-kecil">Logout</a>
+        </div>
+    </div>
+
+    <div class="wadah">
+        <div class="tab-menu">
+            <a href="new-transaction.html" class="tab aktif">New Transaction</a>
+            <a href="history-transaction.html" class="tab">History Transaction</a>
+        </div>
+
+        <div class="nomor-invoice"><b>Invoice No:</b> 76985040926001</div>
+
+        <label>Cari Barang (Ketik: Apel / Susu, lalu tekan Enter)</label>
+        <input type="text" class="kolom-cari" id="cariBarang" placeholder="Ketik nama barang...">
+
+        <table id="tabelHasilCari">
+            <tr>
+                <th>Nama Barang</th><th>Berat</th><th>Stock</th><th>Harga</th><th>Diskon</th><th>Aksi</th>
+            </tr>
+            <tr>
+                <td>Apel Fuji</td><td>1 Kg</td><td>50</td><td>Rp 35.000</td><td>0%</td>
+                <td><button class="tombol tombol-kecil">Pilih</button></td>
+            </tr>
+            <tr>
+                <td>Apel Merah</td><td>1 Kg</td><td>30</td><td>Rp 30.000</td><td>5%</td>
+                <td><button class="tombol tombol-kecil">Pilih</button></td>
+            </tr>
+            <tr>
+                <td>Apel Hijau</td><td>1 Kg</td><td>25</td><td>Rp 28.000</td><td>0%</td>
+                <td><button class="tombol tombol-kecil">Pilih</button></td>
+            </tr>
+        </table>
+
+        <div class="kotak-terpilih" id="kotakTerpilih">
+            <b>Barang Terpilih: Apel Merah</b><br>
+            Harga Satuan: <b>Rp 30.000</b> &nbsp; Sisa Stock: <b>30</b> &nbsp;
+            Qty: <input type="number" id="jumlah" value="1">
+            <button class="tombol tombol-kecil">Masukkan ke Keranjang</button>
+        </div>
+
+        <h3>Daftar Belanjaan</h3>
+        <table id="tabelKeranjang">
+            <tr>
+                <th>Nama Barang</th><th>Harga</th><th>Diskon</th><th>Qty</th><th>Subtotal</th><th>Aksi</th>
+            </tr>
+            <tr>
+                <td>Apel Fuji</td><td>Rp 35.000</td><td>0%</td><td>1</td><td>Rp 35.000</td>
+                <td><button class="tombol tombol-merah tombol-kecil">Hapus</button></td>
+            </tr>
+            <tr>
+                <td>Susu UHT Full Cream</td><td>Rp 18.000</td><td>0%</td><td>3</td><td>Rp 54.000</td>
+                <td><button class="tombol tombol-merah tombol-kecil">Hapus</button></td>
+            </tr>
+        </table>
+
+        <div class="total">Total: Rp 89.000</div>
+
+        <div class="metode-bayar">
+            <b>Metode Pembayaran:</b>
+            <select id="metodePembayaran">
+                <option>Cash</option>
+                <option>Debit</option>
+                <option>Credit</option>
+            </select>
+        </div>
+
+        <button class="tombol tombol-penuh" id="tombolKirim">Submit Transaksi</button>
+    </div>
+</body>
+</html>

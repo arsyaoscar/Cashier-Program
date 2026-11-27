@@ -1,0 +1,141 @@
+/* ===== Variabel warna ===== */
+:root {
+    --warna-utama: #2196f3;
+    --warna-utama-gelap: #1976d2;
+    --warna-judul: #14487f;
+    --warna-garis: #cfe0f1;
+    --warna-error: #d32f2f;
+    --warna-teks: #1f2d3d;
+    --warna-abu: #6b7c8f;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 14px;
+    color: var(--warna-teks);
+    background: linear-gradient(160deg, #eaf4ff, #d4e8fb);
+    min-height: 100vh;
+}
+
+/* ===== Kartu ===== */
+.halaman-masuk {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+}
+
+.kartu {
+    width: 100%;
+    max-width: 380px;
+    background: #fff;
+    border-radius: 16px;
+    padding: 32px 28px;
+    box-shadow: 0 10px 30px rgba(33, 99, 170, .18);
+}
+
+.logo {
+    width: 52px;
+    height: 52px;
+    margin: 0 auto 12px;
+    border-radius: 14px;
+    background: var(--warna-utama);
+    color: #fff;
+    font-size: 26px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.judul {
+    margin: 0;
+    text-align: center;
+    font-size: 22px;
+    color: var(--warna-judul);
+}
+
+.subjudul {
+    margin: 4px 0 20px;
+    text-align: center;
+    color: var(--warna-abu);
+    font-size: 13px;
+}
+
+/* ===== Form ===== */
+.kartu label {
+    display: block;
+    margin: 14px 0 6px;
+    font-weight: 600;
+    font-size: 13px;
+}
+
+.kartu input,
+.kartu select {
+    width: 100%;
+    padding: 11px 12px;
+    border: 1px solid var(--warna-garis);
+    border-radius: 8px;
+    font-size: 14px;
+    background: #fff;
+    transition: border-color .15s, box-shadow .15s;
+}
+
+.kartu input:focus,
+.kartu select:focus {
+    outline: none;
+    border-color: var(--warna-utama);
+    box-shadow: 0 0 0 3px rgba(33, 150, 243, .2);
+}
+
+.pesan-error {
+    color: var(--warna-error);
+    font-size: 13px;
+    margin-top: 10px;
+    min-height: 18px;
+}
+
+/* ===== Tombol & tautan ===== */
+.tombol-penuh {
+    width: 100%;
+    margin-top: 18px;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: var(--warna-utama);
+    color: #fff;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background .15s;
+}
+
+.tombol-penuh:hover {
+    background: var(--warna-utama-gelap);
+}
+
+.tautan {
+    display: block;
+    margin-top: 18px;
+    text-align: center;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--warna-utama-gelap);
+    text-decoration: none;
+}
+
+.tautan:hover {
+    text-decoration: underline;
+}
+
+.tautan-kembali {
+    color: var(--warna-abu);
+    margin-top: 10px;
+    font-weight: normal;
+}

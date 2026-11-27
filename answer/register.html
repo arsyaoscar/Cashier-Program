@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register Akun</title>
+    <link rel="stylesheet" href="register.css">
+</head>
+<body>
+    <div class="halaman-masuk">
+        <div class="kartu"> 
+            <div class="logo">B</div>
+            <h2 class="judul">Register Akun</h2>
+            <p class="subjudul">Buat akun BeeMart baru</p>
+
+            <label>Username</label>
+            <input type="text" id="namaPengguna" placeholder="Masukkan username" autofocus>
+
+            <label>Full Name</label>
+            <input type="text" id="namaLengkap" placeholder="Masukkan nama lengkap">
+
+            <label>Password</label>
+            <input type="password" id="kataSandi" placeholder="Masukkan password">
+
+            <label>Re-Password</label>
+            <input type="password" id="ulangiKataSandi" placeholder="Ulangi password">
+
+            <label>Role</label>
+            <select id="peran">
+                <option value="Cashier">Kasir</option>
+                <option value="Admin">Admin</option>
+            </select>
+
+            <div class="pesan-error" id="pesan"></div>
+
+            <button class="tombol-penuh" id="tombolDaftar">Daftar</button>
+            <a class="tautan" href="login.html">Sudah punya akun? Login</a>
+            <a class="tautan tautan-kembali" href="index.html">Kembali ke Beranda</a>
+        </div>
+    </div>
+</body>
+</html>

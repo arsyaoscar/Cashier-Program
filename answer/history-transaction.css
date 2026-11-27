@@ -1,0 +1,234 @@
+/* ===== Variabel warna ===== */
+:root {
+    --warna-utama: #2196f3;
+    --warna-utama-gelap: #1976d2;
+    --warna-header: #1e88e5;
+    --warna-judul: #14487f;
+    --warna-garis: #cfe0f1;
+    --warna-merah: #ef5350;
+    --warna-merah-gelap: #d32f2f;
+    --warna-teks: #1f2d3d;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 14px;
+    color: var(--warna-teks);
+    background: linear-gradient(160deg, #eaf4ff, #d4e8fb);
+    min-height: 100vh;
+}
+
+/* ===== Header ===== */
+.kepala {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--warna-header);
+    color: #fff;
+    padding: 12px 28px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, .15);
+}
+
+.merek {
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.sisi-kanan {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.info-pengguna {
+    background: rgba(255, 255, 255, .18);
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+/* ===== Wadah & tab ===== */
+.wadah {
+    max-width: 960px;
+    margin: 24px auto;
+    background: #fff;
+    border-radius: 14px;
+    padding: 24px;
+    box-shadow: 0 6px 20px rgba(33, 99, 170, .12);
+}
+
+.tab-menu {
+    display: flex;
+    gap: 6px;
+    border-bottom: 2px solid #e1edf9;
+    margin-bottom: 20px;
+}
+
+.tab {
+    padding: 10px 20px;
+    color: #5b7fa6;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 8px 8px 0 0;
+    transition: background .15s;
+}
+
+.tab:hover {
+    background: #eef6fd;
+}
+
+.tab.aktif {
+    background: var(--warna-utama);
+    color: #fff;
+}
+
+/* ===== Tombol ===== */
+.tombol {
+    display: inline-block;
+    border: none;
+    border-radius: 8px;
+    padding: 9px 16px;
+    color: #fff;
+    font-weight: 600;
+    font-size: 14px;
+    cursor: pointer;
+    background: var(--warna-utama);
+    text-decoration: none;
+    transition: background .15s;
+}
+
+.tombol:hover {
+    background: var(--warna-utama-gelap);
+}
+
+.tombol-merah {
+    background: var(--warna-merah);
+}
+
+.tombol-merah:hover {
+    background: var(--warna-merah-gelap);
+}
+
+.tombol-kecil {
+    padding: 5px 14px;
+    font-size: 12px;
+}
+
+.tombol-penuh {
+    width: 100%;
+    margin-top: 18px;
+    padding: 12px;
+    font-size: 15px;
+}
+
+/* ===== Tabel ===== */
+h3 {
+    margin: 20px 0 10px;
+    color: var(--warna-judul);
+}
+
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    border: 1px solid #d9e8f6;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 16px;
+}
+
+th {
+    background: #e8f2fc;
+    color: var(--warna-judul);
+    text-align: left;
+    padding: 11px 12px;
+    font-size: 13px;
+}
+
+td {
+    padding: 11px 12px;
+    border-top: 1px solid #e6eff8;
+}
+
+tr:nth-child(even) td {
+    background: #f8fbff;
+}
+
+tr:hover td {
+    background: #eef6fd;
+}
+
+input:focus,
+select:focus {
+    outline: none;
+    border-color: var(--warna-utama);
+    box-shadow: 0 0 0 3px rgba(33, 150, 243, .2);
+}
+
+@media (max-width: 600px) {
+    .kepala {
+        padding: 10px 14px;
+    }
+
+    .wadah {
+        margin: 12px;
+        padding: 14px;
+    }
+
+    .wadah table {
+        display: block;
+        overflow-x: auto;
+    }
+
+}
+
+/* ===== Halaman History Transaction ===== */
+.keterangan {
+    color: var(--warna-judul);
+}
+
+.saring {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 12px 0 18px;
+}
+
+.saring input {
+    padding: 9px 10px;
+    border: 1px solid var(--warna-garis);
+    border-radius: 8px;
+}
+
+.nomor-halaman {
+    text-align: center;
+    margin-top: 8px;
+}
+
+.tombol-halaman {
+    display: inline-block;
+    min-width: 34px;
+    padding: 6px 10px;
+    margin: 0 2px;
+    border: 1px solid var(--warna-garis);
+    border-radius: 6px;
+    color: var(--warna-utama-gelap);
+    background: #fff;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.tombol-halaman:hover {
+    background: #eef6fd;
+}
+
+.tombol-halaman.aktif {
+    background: var(--warna-utama);
+    border-color: var(--warna-utama);
+    color: #fff;
+}

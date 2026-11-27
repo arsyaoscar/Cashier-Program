@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BeeMart - History Transaction</title>
+    <link rel="stylesheet" href="history-transaction.css">
+</head>
+<body>
+    <div class="kepala">
+        <span class="merek">BeeMart</span>
+        <div class="sisi-kanan">
+            <span class="info-pengguna">Role: Cashier | Login: steven</span>
+            <a href="login.html" class="tombol tombol-merah tombol-kecil">Logout</a>
+        </div>
+    </div>
+
+    <div class="wadah">
+        <div class="tab-menu">
+            <a href="new-transaction.html" class="tab">New Transaction</a>
+            <a href="history-transaction.html" class="tab aktif">History Transaction</a>
+        </div>
+
+        <i>Pencarian Data Transaksi</i> <b class="keterangan">(Hanya Kasir: steven)</b>
+
+        <div class="saring">
+            <b>Pilih Tanggal:</b>
+            <input type="date" id="tanggal">
+            <button class="tombol" id="tombolCari">Cari Data</button>
+        </div>
+
+        <table id="tabelRiwayat">
+            <tr>
+                <th>No. Transaksi</th><th>Tanggal &amp; Jam</th><th>Kasir</th><th>Jml Item</th><th>Pembayaran</th><th>Total Harga</th>
+            </tr>
+            <tr>
+                <td>76985040926001</td><td>2026-09-04 10:35</td><td>Steven</td><td>14</td><td>Cash</td><td>Rp 374.000</td>
+            </tr>
+            <tr>
+                <td>76985040926002</td><td>2026-09-04 11:20</td><td>Steven</td><td>3</td><td>Debit</td><td>Rp 89.000</td>
+            </tr>
+        </table>
+
+        <div class="nomor-halaman">
+            <span class="tombol-halaman aktif">1</span>
+            <span class="tombol-halaman">2</span>
+        </div>
+    </div>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
